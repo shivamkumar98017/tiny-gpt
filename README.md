@@ -1,10 +1,6 @@
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="90">
-
 # Tiny GPT
 
-**A minimal GPT language model built completely from scratch in PyTorch**  
+**A minimal GPT language model built completely from scratch in PyTorch**
 Understand every line. No magic. No Hugging Face.
 
 <br>
@@ -14,13 +10,11 @@ Understand every line. No magic. No Hugging Face.
 ![From Scratch](https://img.shields.io/badge/From%20Scratch-Yes-3B82F6?style=for-the-badge)
 ![Educational](https://img.shields.io/badge/Educational-Yes-F59E0B?style=for-the-badge)
 
-</div>
-
 ---
 
 ### What is this?
 
-This is a tiny but complete implementation of a **GPT-style transformer** language model.  
+This is a tiny but complete implementation of a **GPT-style transformer** language model.
 It learns to predict the next word from a small custom corpus and can generate text autoregressively.
 
 Perfect for learning how modern LLMs actually work under the hood.
@@ -69,7 +63,7 @@ pip install -r requirements.txt
 python train.py
 ```
 
-After training finishes, a file `tiny_gpt_checkpoint.pt` is created.  
+After training finishes, a file `tiny_gpt_checkpoint.pt` is created.
 You can later load it and continue training or just generate text.
 
 ---
@@ -170,7 +164,7 @@ Next Token Logits
 
 ### Why this project?
 
-Most tutorials jump straight to Hugging Face or large pretrained models.  
+Most tutorials jump straight to Hugging Face or large pretrained models.
 This repo forces you to implement every important piece yourself:
 
 - Causal self-attention with masking
@@ -194,16 +188,9 @@ After reading this code, the internals of GPT-2 / GPT-3 / Llama will feel much l
 
 ---
 
-<div align="center">
+## Author
 
-**Shivam Kumar**  
-AI/ML Engineer • Cybersecurity Enthusiast  
-Motihari, Bihar
+**Shivam Kumar**
+AI & Data Science | Cybersecurity
 
-[GitHub](https://github.com/shivamkumar98017) · [Instagram](https://www.instagram.com/shivamkumar98017/) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) · [X](https://x.com/shivamk344007) · [Email](mailto:shivamk34442@gmail.com)
-
-<br>
-
-<sub>Made with ❤️ and pure PyTorch</sub>
-
-</div>
+[GitHub](https://github.com/shivamkumar98017) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) · [Instagram](https://www.instagram.com/shivamkumar98017/)
