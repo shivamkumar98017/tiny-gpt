@@ -207,3 +207,26 @@ Motihari, Bihar
 <sub>Made with ❤️ and pure PyTorch</sub>
 
 </div>
+
+
+## Experimentation Guide
+
+For meaningful experiments, change one variable at a time and record the result:
+
+- Increase `block_size` to explore longer context windows.
+- Change `embedding_dim` and `n_heads` to explore model capacity.
+- Compare training runs with different learning rates and batch sizes.
+- Try multiple temperatures and top-k values during generation.
+- Save checkpoints from different runs so you can compare them later.
+
+The model dimensions must remain compatible with the attention-head configuration. Keep a note of the corpus and hyperparameters used for each run.
+
+## Scope and Limitations
+
+This is a compact educational GPT-style model trained on a small custom corpus. It is intended to make Transformer components understandable, not to compete with large pretrained language models or provide reliable factual answers.
+
+## Further Reading
+
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+- [PyTorch Documentation](https://pytorch.org/docs/stable/)
+- [Hindi Character-Level Transformer](https://github.com/shivamkumar98017/hindi-character-transformer) — a related from-scratch language-model experiment.
