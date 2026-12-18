@@ -18,8 +18,6 @@ Understand every line. No magic. No Hugging Face.
 
 ---
 
-> **Note:** Some foundational concepts (Python, NumPy, etc.) that are intentionally not covered in this repository are explained in detail in the earlier repositories of this learning series. Refer to those so you don’t have to re-learn the same topics.
-
 ### What is this?
 
 This is a tiny but complete implementation of a **GPT-style transformer** language model.  
